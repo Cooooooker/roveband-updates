@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.22",
-  "notes": "手机上的迷你播放条平时收成角落里一张转动的小唱片，不再挡内容；点一下展开完整控制，一滚动又会收起。\n",
+  "version": "1.1.23",
+  "notes": "在电台详情里点播放后，详情会收起，交给迷你播放器。iPhone 新安装包还会在锁屏和灵动岛上显示正在收听的电台。\n",
   "platforms": {},
   "package": {
-    "version": "1.1.22",
-    "build": 132,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.22/user.zhipengcheng.roveband-132.nshpkg",
-    "sha256": "084e020db65ebfa635d488c75f7615f620c872b5cd35bc8dc97dbe598788d65f",
-    "size": 1720213,
+    "version": "1.1.23",
+    "build": 133,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.23/user.zhipengcheng.roveband-133.nshpkg",
+    "sha256": "1b46d162e6a3a7916e4ee174dadfe954b83514fa1289441a33576e9092a2a215",
+    "size": 1726939,
     "minRuntime": "0.7.2"
   }
 }
