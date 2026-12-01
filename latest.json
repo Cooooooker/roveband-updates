@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.27",
-  "notes": "Tuning the globe is quieter: no more static while you sweep it, and the station keeps its volume. A pinch to zoom no longer turns the globe or locks a station by accident.\n",
+  "version": "1.1.28",
+  "notes": "Roveband uses much less battery: animations and live skies rest while the app is in the background or covered by the player, the globe's clouds and lights draw far less often, and nothing you can see looks different.\n",
   "platforms": {},
   "package": {
-    "version": "1.1.27",
-    "build": 137,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.27/user.zhipengcheng.roveband-137.nshpkg",
-    "sha256": "f1f52d4df39376b3f6d5f314b5184ec9b430397bc7e397c4be131abccc46aa53",
-    "size": 1804283,
+    "version": "1.1.28",
+    "build": 138,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.28/user.zhipengcheng.roveband-138.nshpkg",
+    "sha256": "69d58237da03e303ae29f6c55584a3eaeb20395cea46f12fb103f122ea714b40",
+    "size": 1812360,
     "minRuntime": "0.7.2"
   }
 }
