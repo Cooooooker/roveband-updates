@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.18",
-  "notes": "开始播放后，漫频才会出现在锁屏、控制中心和 Android 通知栏，同时修复了 Android 上启动即闪退的问题。\n",
+  "version": "1.1.19",
+  "notes": "全新的地球：深色模式下是从太空看到的地球，有云层、真实的昼夜和闪烁的城市灯火；浅色模式是同样光照下更细腻的地图集。新增中国和香港的 16 个电台，排在最前。\n",
   "platforms": {},
   "package": {
-    "version": "1.1.18",
-    "build": 128,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.18/user.zhipengcheng.roveband-128.nshpkg",
-    "sha256": "d00e711f27f93c16362192d993c6db9422f97fcc6f077d2e7dfd76e98351278d",
-    "size": 1413070,
+    "version": "1.1.19",
+    "build": 129,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.19/user.zhipengcheng.roveband-129.nshpkg",
+    "sha256": "6f65ab785c94baa834b1ca4c34ae162e6b3df6f170c469653bf952ea710692f5",
+    "size": 1579199,
     "minRuntime": "0.7.2"
   }
 }
