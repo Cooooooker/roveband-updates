@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.21",
-  "notes": "所有播放界面对电台状态的说法统一了：等待出声时是琥珀色，正在收听是绿色，失败时变红并给出原因和重试；收起的唱片只在真正出声时才转。手机上的小按钮更容易点中。\n",
+  "version": "1.1.22",
+  "notes": "手机上的迷你播放条平时收成角落里一张转动的小唱片，不再挡内容；点一下展开完整控制，一滚动又会收起。\n",
   "platforms": {},
   "package": {
-    "version": "1.1.21",
-    "build": 131,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.21/user.zhipengcheng.roveband-131.nshpkg",
-    "sha256": "7b1929e37b41926b4692f3f6727f08024f3cc04e03fc979b759e93dc40ba456e",
-    "size": 1716367,
+    "version": "1.1.22",
+    "build": 132,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.22/user.zhipengcheng.roveband-132.nshpkg",
+    "sha256": "084e020db65ebfa635d488c75f7615f620c872b5cd35bc8dc97dbe598788d65f",
+    "size": 1720213,
     "minRuntime": "0.7.2"
   }
 }
