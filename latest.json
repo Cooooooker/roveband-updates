@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.19",
-  "notes": "全新的地球：深色模式下是从太空看到的地球，有云层、真实的昼夜和闪烁的城市灯火；浅色模式是同样光照下更细腻的地图集。新增中国和香港的 16 个电台，排在最前。\n",
+  "version": "1.1.20",
+  "notes": "首次打开会调到离你最近的电台。点电台可以看详情，世界页可以左右滑动切换国家，调频刻度可以像旋钮一样拖动；滚动时迷你播放条会收成一张转动的唱片。锁屏会显示电台封面，检查更新会告诉你上次检查的时间。\n",
   "platforms": {},
   "package": {
-    "version": "1.1.19",
-    "build": 129,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.19/user.zhipengcheng.roveband-129.nshpkg",
-    "sha256": "6f65ab785c94baa834b1ca4c34ae162e6b3df6f170c469653bf952ea710692f5",
-    "size": 1579199,
+    "version": "1.1.20",
+    "build": 130,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.20/user.zhipengcheng.roveband-130.nshpkg",
+    "sha256": "2d1d5f7103aa2108c32ca9402e1c7e09ed05ed06f0655603b56232d8126dac83",
+    "size": 1699612,
     "minRuntime": "0.7.2"
   }
 }
