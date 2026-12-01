@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.24",
-  "notes": "英文界面下，中文名的电台会显示英文名，搜索时用中文名或英文名都能找到。来自电台目录的电台，地区名统一写作中国香港、中国澳门、中国台湾。\n",
+  "version": "1.1.25",
+  "notes": "搜索和按国家浏览时，不再显示政治宣传类电台；漫频只收录音乐、文化和城市电台。\n",
   "platforms": {},
   "package": {
-    "version": "1.1.24",
-    "build": 134,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.24/user.zhipengcheng.roveband-134.nshpkg",
-    "sha256": "b5b9c040c9ce02364b1eea1af8910c7af05e19bb83ad70f2320812186ac1a98f",
-    "size": 1742240,
+    "version": "1.1.25",
+    "build": 135,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.25/user.zhipengcheng.roveband-135.nshpkg",
+    "sha256": "dc18d0f0cb055b0a14993a05479b230196ba9fad69b16fd8b1f90376a0c98b35",
+    "size": 1746577,
     "minRuntime": "0.7.2"
   }
 }
