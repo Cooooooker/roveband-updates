@@ -1,0 +1,14 @@
+{
+  "id": "user.zhipengcheng.roveband",
+  "version": "1.1.18",
+  "notes": "开始播放后，漫频才会出现在锁屏、控制中心和 Android 通知栏，同时修复了 Android 上启动即闪退的问题。\n",
+  "platforms": {},
+  "package": {
+    "version": "1.1.18",
+    "build": 128,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.18/user.zhipengcheng.roveband-128.nshpkg",
+    "sha256": "d00e711f27f93c16362192d993c6db9422f97fcc6f077d2e7dfd76e98351278d",
+    "size": 1413070,
+    "minRuntime": "0.7.2"
+  }
+}
