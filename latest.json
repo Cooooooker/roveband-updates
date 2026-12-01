@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.20",
-  "notes": "首次打开会调到离你最近的电台。点电台可以看详情，世界页可以左右滑动切换国家，调频刻度可以像旋钮一样拖动；滚动时迷你播放条会收成一张转动的唱片。锁屏会显示电台封面，检查更新会告诉你上次检查的时间。\n",
+  "version": "1.1.21",
+  "notes": "所有播放界面对电台状态的说法统一了：等待出声时是琥珀色，正在收听是绿色，失败时变红并给出原因和重试；收起的唱片只在真正出声时才转。手机上的小按钮更容易点中。\n",
   "platforms": {},
   "package": {
-    "version": "1.1.20",
-    "build": 130,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.20/user.zhipengcheng.roveband-130.nshpkg",
-    "sha256": "2d1d5f7103aa2108c32ca9402e1c7e09ed05ed06f0655603b56232d8126dac83",
-    "size": 1699612,
+    "version": "1.1.21",
+    "build": 131,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.21/user.zhipengcheng.roveband-131.nshpkg",
+    "sha256": "7b1929e37b41926b4692f3f6727f08024f3cc04e03fc979b759e93dc40ba456e",
+    "size": 1716367,
     "minRuntime": "0.7.2"
   }
 }
