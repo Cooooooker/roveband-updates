@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.23",
-  "notes": "在电台详情里点播放后，详情会收起，交给迷你播放器。iPhone 新安装包还会在锁屏和灵动岛上显示正在收听的电台。\n",
+  "version": "1.1.24",
+  "notes": "英文界面下，中文名的电台会显示英文名，搜索时用中文名或英文名都能找到。来自电台目录的电台，地区名统一写作中国香港、中国澳门、中国台湾。\n",
   "platforms": {},
   "package": {
-    "version": "1.1.23",
-    "build": 133,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.23/user.zhipengcheng.roveband-133.nshpkg",
-    "sha256": "1b46d162e6a3a7916e4ee174dadfe954b83514fa1289441a33576e9092a2a215",
-    "size": 1726939,
+    "version": "1.1.24",
+    "build": 134,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.24/user.zhipengcheng.roveband-134.nshpkg",
+    "sha256": "b5b9c040c9ce02364b1eea1af8910c7af05e19bb83ad70f2320812186ac1a98f",
+    "size": 1742240,
     "minRuntime": "0.7.2"
   }
 }
