@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.29",
-  "notes": "The globe's twinkling city lights now use a fraction of the battery they did. On short phones the globe sizes itself so Play always stays above the tab bar.\n",
+  "version": "1.1.30",
+  "notes": "An update that can't download over a flaky connection now says so, and tries again on its own, instead of reporting a failed verification.\n",
   "platforms": {},
   "package": {
-    "version": "1.1.29",
-    "build": 139,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.29/user.zhipengcheng.roveband-139.nshpkg",
-    "sha256": "741a1b74423e6cbf27fc494384700588198582e93896c11a07f623015c715e8b",
-    "size": 1826624,
+    "version": "1.1.30",
+    "build": 140,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.30/user.zhipengcheng.roveband-140.nshpkg",
+    "sha256": "56cb98fa576a52d98c89fb3c8812c80e5a898a8aa91ea24e4acbecaa131b7e2e",
+    "size": 1830435,
     "minRuntime": "0.7.2"
   }
 }
