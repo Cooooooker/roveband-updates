@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.32",
-  "notes": "Rain and snow behind the globe use noticeably less battery, and look the same.\n",
+  "version": "1.1.33",
+  "notes": "Rain and snow behind the globe now use far less battery; the streaks are a touch softer.\n",
   "platforms": {},
   "package": {
-    "version": "1.1.32",
-    "build": 142,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.32/user.zhipengcheng.roveband-142.nshpkg",
-    "sha256": "57182953bf001b698620b6b6cf13fe6fccfb4bc4f10a1722bb6e12621305e6ec",
-    "size": 1837142,
+    "version": "1.1.33",
+    "build": 143,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.33/user.zhipengcheng.roveband-143.nshpkg",
+    "sha256": "aa8a61742bbc49009d316f75f7ce64bea916f5bb48eef292645bc192561cccb6",
+    "size": 1839837,
     "minRuntime": "0.7.2"
   }
 }
