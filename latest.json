@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.30",
-  "notes": "An update that can't download over a flaky connection now says so, and tries again on its own, instead of reporting a failed verification.\n",
+  "version": "1.1.31",
+  "notes": "A station keeps playing in the background after you tune the globe. The weather behind the globe uses less battery.\n",
   "platforms": {},
   "package": {
-    "version": "1.1.30",
-    "build": 140,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.30/user.zhipengcheng.roveband-140.nshpkg",
-    "sha256": "56cb98fa576a52d98c89fb3c8812c80e5a898a8aa91ea24e4acbecaa131b7e2e",
-    "size": 1830435,
+    "version": "1.1.31",
+    "build": 141,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.31/user.zhipengcheng.roveband-141.nshpkg",
+    "sha256": "1abd8137d0f30df8eb0399a50c4a236a4b8949542c30e5c328e061bc717452db",
+    "size": 1835087,
     "minRuntime": "0.7.2"
   }
 }
