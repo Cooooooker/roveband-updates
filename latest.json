@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.28",
-  "notes": "Roveband uses much less battery: animations and live skies rest while the app is in the background or covered by the player, the globe's clouds and lights draw far less often, and nothing you can see looks different.\n",
+  "version": "1.1.29",
+  "notes": "The globe's twinkling city lights now use a fraction of the battery they did. On short phones the globe sizes itself so Play always stays above the tab bar.\n",
   "platforms": {},
   "package": {
-    "version": "1.1.28",
-    "build": 138,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.28/user.zhipengcheng.roveband-138.nshpkg",
-    "sha256": "69d58237da03e303ae29f6c55584a3eaeb20395cea46f12fb103f122ea714b40",
-    "size": 1812360,
+    "version": "1.1.29",
+    "build": 139,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.29/user.zhipengcheng.roveband-139.nshpkg",
+    "sha256": "741a1b74423e6cbf27fc494384700588198582e93896c11a07f623015c715e8b",
+    "size": 1826624,
     "minRuntime": "0.7.2"
   }
 }
