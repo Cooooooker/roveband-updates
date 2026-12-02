@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.31",
-  "notes": "A station keeps playing in the background after you tune the globe. The weather behind the globe uses less battery.\n",
+  "version": "1.1.32",
+  "notes": "Rain and snow behind the globe use noticeably less battery, and look the same.\n",
   "platforms": {},
   "package": {
-    "version": "1.1.31",
-    "build": 141,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.31/user.zhipengcheng.roveband-141.nshpkg",
-    "sha256": "1abd8137d0f30df8eb0399a50c4a236a4b8949542c30e5c328e061bc717452db",
-    "size": 1835087,
+    "version": "1.1.32",
+    "build": 142,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.32/user.zhipengcheng.roveband-142.nshpkg",
+    "sha256": "57182953bf001b698620b6b6cf13fe6fccfb4bc4f10a1722bb6e12621305e6ec",
+    "size": 1837142,
     "minRuntime": "0.7.2"
   }
 }
