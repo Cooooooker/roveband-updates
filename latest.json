@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.2.0",
-  "notes": "Phones get the Mac's new look: one title per page, the player as a bar above the tabs, a band of day and night to choose countries, each favorite city's sky now, and a star chart of where you listened.\n",
+  "version": "1.2.1",
+  "notes": "Finer details: one margin for every card and bar on phones, the station card opens upward smoothly, and World chooses countries on the band alone (press one again for all of them).\n",
   "platforms": {},
   "package": {
-    "version": "1.2.0",
-    "build": 146,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.2.0/user.zhipengcheng.roveband-146.nshpkg",
-    "sha256": "5d8ac7491abf76abba6da64e5a5f58337bb04e28448f5bf98712d6d4f020d448",
-    "size": 1860719,
+    "version": "1.2.1",
+    "build": 147,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.2.1/user.zhipengcheng.roveband-147.nshpkg",
+    "sha256": "30006775adb0b60573083a7fdb81b07516bedb0cbc95e948130c671281bdc007",
+    "size": 1865740,
     "minRuntime": "0.7.2"
   }
 }
