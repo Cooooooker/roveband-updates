@@ -1,14 +1,14 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.1.35",
-  "notes": "A new look on the Mac: navigation and the player float over a night sky, World shows where it is day and night now, Favorites open a window on each city's sky, and History charts where you listened.\n",
+  "version": "1.2.0",
+  "notes": "Phones get the Mac's new look: one title per page, the player as a bar above the tabs, a band of day and night to choose countries, each favorite city's sky now, and a star chart of where you listened.\n",
   "platforms": {},
   "package": {
-    "version": "1.1.35",
-    "build": 145,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.1.35/user.zhipengcheng.roveband-145.nshpkg",
-    "sha256": "6e6ef45b645379f27abaf0515a8f41eb46c14acdf9397949dbd6a58755ed0fed",
-    "size": 1893095,
+    "version": "1.2.0",
+    "build": 146,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.2.0/user.zhipengcheng.roveband-146.nshpkg",
+    "sha256": "5d8ac7491abf76abba6da64e5a5f58337bb04e28448f5bf98712d6d4f020d448",
+    "size": 1860719,
     "minRuntime": "0.7.2"
   }
 }
