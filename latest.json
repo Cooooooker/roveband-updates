@@ -1,14 +1,20 @@
 {
   "id": "user.zhipengcheng.roveband",
-  "version": "1.2.1",
-  "notes": "Finer details: one margin for every card and bar on phones, the station card opens upward smoothly, and World chooses countries on the band alone (press one again for all of them).\n",
+  "version": "1.2.2",
+  "notes": "Faster everywhere: a newer engine draws every page more quickly, the weather sky takes less power, and on iPhone the Lock Screen player goes away when you swipe Roveband closed.\n",
   "platforms": {},
   "package": {
-    "version": "1.2.1",
-    "build": 147,
-    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.2.1/user.zhipengcheng.roveband-147.nshpkg",
-    "sha256": "30006775adb0b60573083a7fdb81b07516bedb0cbc95e948130c671281bdc007",
-    "size": 1865740,
-    "minRuntime": "0.7.2"
+    "version": "1.2.2",
+    "build": 148,
+    "url": "https://raw.githubusercontent.com/Cooooooker/roveband-updates/main/1.2.2/user.zhipengcheng.roveband-148.nshpkg",
+    "sha256": "c61f7ef2f00e71fc5f7988ee13cad3a5236614193eae6027eb5b3463e5ea0b19",
+    "size": 1987256,
+    "minRuntime": "0.10.1",
+    "requires": {
+      "roveband-media": {
+        "version": "0.1.0",
+        "optional": true
+      }
+    }
   }
 }
